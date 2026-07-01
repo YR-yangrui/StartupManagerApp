@@ -1,0 +1,25 @@
+README.md
+  s_45ae4f3fa347b3::t_d3381d698fa106 1-70
+StartupManagerApp.csproj
+  s_45ae4f3fa347b3::t_287f923739dafd 1-30
+ViewModels/MainWindowViewModel.cs
+  s_45ae4f3fa347b3::t_665c5642af4b68 1-160
+Views/MainWindow.axaml
+  s_45ae4f3fa347b3::t_2f9dc66fdc7a92 1-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.8",
+  "base_commit_sha": "7069c81490331d13945d4643891279e854d57511",
+  "prompts": {},
+  "sessions": {
+    "s_45ae4f3fa347b3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_0e40e927affegR4C0Bk9WgbZBq",
+        "model": "unknown"
+      },
+      "human_author": "yangrui <yangrui@playorcas.com>"
+    }
+  }
+}
