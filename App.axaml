@@ -1,0 +1,15 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="StartupManagerApp.App"
+             xmlns:local="using:StartupManagerApp"
+             RequestedThemeVariant="Light">
+             <!-- 强制浅色主题，避免系统暗色模式下 DataGrid 和输入框文字对比度过低。 -->
+
+    <Application.DataTemplates>
+        <local:ViewLocator/>
+    </Application.DataTemplates>
+  
+    <Application.Styles>
+        <FluentTheme />
+    </Application.Styles>
+</Application>
